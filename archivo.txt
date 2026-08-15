@@ -1,2 +1,2 @@
 Version 1: Este es el contenido inicial del archivo
-
+Version 2: Uso de tag para el acceso rapido al versionamiento.
